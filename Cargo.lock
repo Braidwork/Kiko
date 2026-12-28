@@ -4081,7 +4081,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "32497e9a4c7b38532efcdebeef879707aa9f794296a4f0244f6f69e9bc8574bd"
 dependencies = [
  "fastrand",
- "getrandom 0.3.4",
+ "getrandom 0.4.4",
  "once_cell",
  "rustix",
  "windows-sys 0.61.2",
@@ -4098,13 +4098,14 @@ dependencies = [
 
 [[package]]
 name = "text-splitter"
-version = "0.33.3"
+version = "0.33.6"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "78f4e0eebd276219c32af9eebff99d69720120efafd295a65766279fd029d11c"
+checksum = "fc5e7a934f13bfe52c91b3d518b1edfdea27a373641e5aead7bc5e46c0649573"
 dependencies = [
  "ahash",
  "auto_enums",
  "either",
+ "icu_properties",
  "icu_provider",
  "icu_segmenter",
  "itertools 0.15.0",
