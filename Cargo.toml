@@ -129,7 +129,7 @@ windows = {version = "0.62.2", features = ["Win32_Globalization", "Win32_System_
 
 [target.'cfg(target_env = "musl")'.dependencies]
 # openssl = { version = "0.10.81", features = ["vendored"] }
-mimalloc = "0.1.52"
+mimalloc = "3.7.3"
 
 [profile.dev]
 debug = 2
